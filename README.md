@@ -10,7 +10,7 @@ ORCID: [0009-0005-6194-1845](https://orcid.org/0009-0005-6194-1845) · Contact: 
 A unified mathematical and computational framework for **singularity-free (*zero-NaN*) arithmetic and geometry** across indefinite, hyperbolic, and non-associative algebras—bridging machine-checked **Lean 4** proofs (`0 sorry`) with branchless **SIMD / WebGPU / Vulkan** kernels.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5620d64f-44a9-40e3-9c47-eb404776fedc" alt="Dipolar Geometry — Singularity-Free Skeletal Kinematics & Skinning Without 180° Antipodal Flips" width="680"/>
+  <img src="https://github.com/airoman/airoman/blob/main/02_skeletal_bones_and_skinning_no_180_flip.gif" alt="Dipolar Geometry — Singularity-Free Skeletal Kinematics & Skinning Without 180° Antipodal Flips" width="680"/>
 </p>
 
 ### Core Pillars
