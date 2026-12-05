@@ -1,4 +1,4 @@
-# Mariano Martín Ramírez Tamayo (`airoman`)
+# Mariano Martín Ramírez Tamayo
 
 **Independent Researcher** · Algebra, Differential Geometry, Formal Verification (Lean 4) & Real-Time SIMD/GPU Computing  
 ORCID: [0009-0005-6194-1845](https://orcid.org/0009-0005-6194-1845) · Contact: `mariano@kippel.tech`
@@ -10,7 +10,8 @@ ORCID: [0009-0005-6194-1845](https://orcid.org/0009-0005-6194-1845) · Contact: 
 A unified mathematical and computational framework for **singularity-free (*zero-NaN*) arithmetic and geometry** across indefinite, hyperbolic, and non-associative algebras—bridging machine-checked **Lean 4** proofs (`0 sorry`) with branchless **SIMD / WebGPU / Vulkan** kernels.
 
 <p align="center">
-  <img src="https://github.com/airoman/airoman/blob/main/02_skeletal_bones_and_skinning_no_180_flip.gif" alt="Dipolar Geometry — Singularity-Free Skeletal Kinematics & Skinning Without 180° Antipodal Flips" width="680"/>
+  <img width="960" height="480" alt="02_ln0_and_tan_asymptote_sweep" src="https://github.com/user-attachments/assets/21dc6c93-c0c9-48d2-88e8-8d95fd3a89b4" />
+
 </p>
 
 ### Core Pillars
