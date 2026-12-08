@@ -1,6 +1,6 @@
 # Mariano Martín Ramírez Tamayo
 
-**Independent Researcher** · Algebra, Differential Geometry, Formal Verification (Lean 4) & Real-Time SIMD/GPU Computing  
+GPU Compute, Massive-Scale AI Systems & Geometric Algebra. Building branchless Vulkan/CUDA/SIMD kernels, E8 neural quantizers & Lean 4-verified math engines.
 ORCID: [0009-0005-6194-1845](https://orcid.org/0009-0005-6194-1845) · Contact: `mariano@kippel.tech`
 
 ---
